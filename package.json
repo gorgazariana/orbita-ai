@@ -1,0 +1,14 @@
+{
+  "name": "orbita-ai",
+  "version": "2.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Explore AI progress across 12 research fields and three scenarios.",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "start": "node scripts/dev.mjs",
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/test.mjs && node scripts/chart-test.mjs && node scripts/demo-test.mjs"
+  }
+}
